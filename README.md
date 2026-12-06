@@ -48,4 +48,4 @@ Python, pandas, matplotlib, seaborn, Jupyter.
 
 ## About me
 
-I'm Youssef, an electrical engineer working in aircraft maintenance, and I've been building my data analysis skills on the side. I'd love to hear what you think.
+I'm Youssef and I've been building my data analysis skills on the side. I'd love to hear what you think.
